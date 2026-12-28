@@ -1,11 +1,11 @@
 # Flop miner watch
 
-333 miner trên Flop testnet có **tỉ lệ hoàn thành phiên từ 50% đến dưới 70%**.
+333 miners on the Flop testnet with a **session completion rate from 50% to under 70%**.
 
-- Đo on-chain khoảng 40.000 khối (chừng 1 ngày), ngày 28/12.
-- Chỉ tính miner có từ 10 phiên, và các phiên đã đủ cũ để biết kết quả.
-- Danh sách: [miners.csv](miners.csv).
+- Measured on-chain over about 40,000 blocks (roughly 1 day), on December 28.
+- Only miners with at least 10 sessions, counting only sessions old enough to have a known outcome.
+- List: [miners.csv](miners.csv).
 
-## Đọc trước khi dùng
+## Read before using
 
-Tỉ lệ này nghĩa là cứ 10 phiên thì khoảng 3 đến 5 phiên không chốt được, và bạn vẫn mất phí mở. Phiên hỏng có thể do miner, do mạng hoặc do người mua. Số liệu đổi theo ngày. Tự kiểm tra lại trước khi chi.
+At this rate, about 3 to 5 out of every 10 sessions fail to settle, and you still lose the opening fee. A failed session can be caused by the miner, the network or the buyer. The numbers change from day to day. Check them yourself before spending.
